@@ -1,27 +1,44 @@
 # Property Management System
 
-A PHP and MySQL system for managing tenants, rooms, rental payments, and reports.
+> Property Management System — sample project by Alan Teh (MyAlanteh)
 
-## Features
-- Tenant management
-- Room management
-- Rental payment tracking
-- Receipt records
-- Admin dashboard
-- Report-ready database schema
+## Overview
 
-## Technologies
-- PHP
-- MySQL
-- HTML
-- CSS
-- JavaScript
+Property Management System — sample project by Alan Teh (MyAlanteh). This repository is a **sample project** demonstrating practical PHP, MySQL work by [Alan Teh — MyAlanteh](https://github.com/myalanteh).
 
-## Installation
-1. Upload files to local server or hosting.
-2. Import `database.sql` into MySQL.
-3. Update database settings in `config.php`.
-4. Open `index.php` in browser.
+## What is inside
 
-## Author
-Alan Teh
+| File / folder | Purpose |
+| --- | --- |
+| `.gitignore` | Git ignore rules |
+| `LICENSE` | Licence |
+| `assets` | Images and static assets |
+| `config.php` | Configuration (database credentials) |
+| `database.sql` | Database schema and seed data |
+| `index.php` | Main entry point |
+
+## Tech stack
+
+`PHP`, `MySQL`
+
+## Getting started
+
+Upload the PHP files to a PHP 8+ host or include the plugin/theme folder in your WordPress installation as its README instructs.
+
+## Notes
+
+- Sample/demonstration code: review and adapt before using it in production.
+- No warranty is provided. Third-party assets, plugins and trademarks belong to their respective owners.
+- Screenshots and live examples of related work: [myalanteh.site/services](https://myalanteh.site/services).
+
+## About the developer
+
+**Alan Teh — MyAlanteh** · WordPress · CRM · Automation · PHP · Cloudflare
+
+- Website: https://myalanteh.site
+- Custom work and quotes: https://myalanteh.site/services
+- Email: support@myalanteh.site
+
+## Licence
+
+All rights reserved by the author unless a `LICENSE` file in this repository states otherwise.
